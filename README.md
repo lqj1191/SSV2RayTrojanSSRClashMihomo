@@ -2,6 +2,8 @@
 
 长期以来，我亲自体验并严格筛选了众多翻墙机场服务，这里整理出目前最稳定、最快速、性价比最高的推荐！这些机场技术成熟，拥有经过优化的中国大陆线路，包括公网中转或专线网络。不论您是在学习还是从事外贸或者解锁观看流媒体，这些科学上网机场都能提供高度稳定的翻墙服务，满足您的日常需求。
 
+> 找不到工具？（支持 Android/IOS/鸿蒙/Windows/Mac/Linux 客户端）[科学上网客户端](https://github.com/lqj1191/SSV2RayTrojanSSRClashMihomo/blob/main/note/download.md)
+
 
 ## 高级机场区 —— 畅享极致全球网络体验
 ### [FatcatCloud](https://inv03.fcweba.cc/register?aff=gLsAIpMF)
