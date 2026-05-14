@@ -32,16 +32,14 @@
 
 ## 中级机场区 —— 稳定高速、性价比之选
 
-### [liltpupu](https://training.lilt-pupu.cc/#/register?code=xTwH26TW)
+### [liltpupu](https://liltpup.top/#/register?code=xTwH26TW)
 - 核心优势：全大陆优质中转线路，不限速 SS 机场，确保 4K 视频秒开、8K 超清不卡顿.
 - 节点地区：香港，台湾，日本，新加坡，美国，英国，瑞士，越南，意大利，韩国，西班牙，印度，德国，马来西亚，巴西，加拿大，俄罗斯，乌克兰，泰国，土耳其等。
 - 流媒体解锁：解锁Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN等主流流媒体。 解锁 ChatGPT。
 - 超值套餐：提供 不限时纯流量一次性套餐，随用随付，经济实惠！
 - 超值活动：
     - 永久 95 折优惠券 （优惠码：Star95）。
-    - 五一劳动节 8 折券 （优惠码：pupu8）。
-    - 活动有效时间： 2026/4/28 00:00 -- 2025/5/5 23:59
-- [👉 官网地址](https://training.lilt-pupu.cc/#/register?code=xTwH26TW)
+- [👉 官网地址](https://liltpup.top/#/register?code=xTwH26TW)
 
 
 ### [智连云](https://zzzzz8.com/register?code=aEHdpA0m)
