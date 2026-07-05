@@ -111,6 +111,13 @@
 
 ---
 
+## Clash配置推荐
+
+- **[Mihomo / Clash Meta 核心专用配置精选合集](https://github.com/HenryChiao/mihomo_yamls)**
+
+
+---
+
 ## 😊 **最后**：  
 如果你觉得这篇推荐对你有所帮助，请点击右上角的 star ⭐️，支持我持续更新更多优质资源。💚  
 
