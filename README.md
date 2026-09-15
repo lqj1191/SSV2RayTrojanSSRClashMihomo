@@ -13,13 +13,6 @@
 - 超值套餐：节点全部1倍率。支持ChatGPT、Claude等AI tools
 - [👉 官网地址](https://inv03.fcweba.cc/register?aff=gLsAIpMF)
 
-### [NiceDuck](https://vuser.niceduck.io/register?code=HnuuqBIS)
-- 核心优势：多入口隧道中转 SS 线路，国内直连加速，高 SLA 保障，让你在任何网络环境下都能畅享全球高速上网。
-- 节点地区：香港，澳门，台湾，日本，新加坡，美国，韩国等。
-流媒体解锁：支持全节点流媒体（包括 ChatGPT、Netflix、Disney+/Dazn、动画疯、Abema、DMM 等），呈现影院级超清观影体验.
-- 超值套餐：流量包套餐低至每月 6.66 元，性价比超高！同时赠送硬盘服 Emby，配合国内直连线路和 0.01 倍率专属节点，4K 影片秒开。
-- [👉 官网地址](https://vuser.niceduck.io/register?code=HnuuqBIS)
-
 ### [StarTrail星轨](https://plinkc.sbs/#/register?code=CnzjTyBZ)
 - 核心优势：全中转大机场，拥有 100+ 节点，4K 视频无卡顿、8K 超清流畅。套餐可联系客服定制。
 - 节点地区：香港，台湾，美国，日本，新加坡，韩国，越南，马来西亚，印度，德国，俄罗斯，英国，加拿大，乌克兰等
